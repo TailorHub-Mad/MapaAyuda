@@ -20,7 +20,7 @@ const CommingSoon = props => {
         <CommingSoonStyle display={props.display}>
             <div className="green">
                 <div className="logo">
-                    <img className="iconLogo" src="/static/svg/logoMapaAyuda.svg" />
+                    <img className="iconLogo" src="/static/svg/logoIrene.svg" alt="Irene" />
                 </div>
                 <div className="textGreen">
                     <ParagraphTitle align="center">{t("csTitle")}</ParagraphTitle>
@@ -39,7 +39,7 @@ const CommingSoon = props => {
 
             <div className="greenOpacity">
                 <div className="iconWord" >
-                    <img src="/static/svg/iconMapaAyuda.svg" />
+                    <img src="/static/svg/iconIrene.svg" alt="Irene" />
                 </div>
             </div>
         </CommingSoonStyle>
