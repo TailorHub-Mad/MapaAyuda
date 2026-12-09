@@ -29,7 +29,7 @@ const Nav = props => {
         <NavStyle view={view}>
             <header className="mobile">
                 <div className="symbol">
-                    <Link href="/index"><img src="/static/svg/symbolMapaAyuda.svg" /></Link>
+                    <Link href="/index"><img src="/static/svg/symbolIrene.svg" alt="Irene" /></Link>
                     <img  onClick={handleOpen} cursor={"true"} src="/static/svg/openMenu.svg" />
 
                 </div>
@@ -49,7 +49,7 @@ const Nav = props => {
                                     <ParagraphHeader size="16px"color="#76991E">{t("text")}</ParagraphHeader>
                                     <Link href=""><ParagraphHeader size="16px" color="#76991E" >{t("nav6")}</ParagraphHeader></Link>
                                 </div>
-                                <img src="/static/svg/logoMapaAyuda.svg" />
+                                <img src="/static/svg/logoIrene.svg" alt="Irene" />
                             </div>
                         </div>
                     </div>
@@ -58,7 +58,7 @@ const Nav = props => {
 
             <header className="desktop">
                 <div className="logo">
-                    <Link href="/index"><img src="/static/svg/logoMapaAyuda.svg" /></Link>
+                    <Link href="/index"><img src="/static/svg/logoIrene.svg" alt="Irene" /></Link>
                 </div>
                 <nav>
                     <Link href="/"><ParagraphBody >{t("nav1")}</ParagraphBody></Link>

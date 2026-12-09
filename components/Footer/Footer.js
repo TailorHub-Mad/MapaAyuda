@@ -40,7 +40,7 @@ const Footer = props => {
             <div className="greenOpacity">
                 <div className="textGreenOpacity">
                     <div className="iconWord" >
-                        <img src="/static/svg/iconMapaAyuda.svg" />
+                        <img src="/static/svg/iconIrene.svg" alt="Irene" />
                     </div>
                     <div className="navSeo">
                         <div className="idiomsMovil">
